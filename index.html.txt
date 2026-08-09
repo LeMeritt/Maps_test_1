@@ -1,8 +1,9 @@
 <!doctype html>
 <html>
+  <head>
+    <title>This is a blank webpage.</title>
+  </head>
   <body>
-    <p>This is a blank webpage.</p>
+    <p>If you can see this, the test has worked.</p>
   </body>
 </html>
-@LeMeritt
-Comment
